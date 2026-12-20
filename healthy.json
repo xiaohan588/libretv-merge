@@ -1,7 +1,11 @@
 {
- "name": "健康源 (28 点播 / 0 直播) · 2026-12-20 05:19",
+ "name": "健康源 (29 点播 / 0 直播) · 2026-12-20 12:38",
  "version": 2,
  "sources": [
+  {
+   "name": "鲨鱼资源站",
+   "url": "https://shayuapi.com/api.php/provide/vod"
+  },
   {
    "name": "桃花资源站",
    "url": "https://thzy1.me/api.php/provide/vod"
@@ -43,10 +47,6 @@
    "url": "https://apilj.com/api.php/provide/vod"
   },
   {
-   "name": "鲨鱼资源站",
-   "url": "https://shayuapi.com/api.php/provide/vod"
-  },
-  {
    "name": "155资源站",
    "url": "https://155api.com/api.php/provide/vod"
   },
@@ -65,6 +65,10 @@
   {
    "name": "玉兔资源站",
    "url": "https://apiyutu.com/api.php/provide/vod"
+  },
+  {
+   "name": "艾旦资源站",
+   "url": "https://lovedan.net/api.php/provide/vod"
   },
   {
    "name": "豪华资源站",
