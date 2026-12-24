@@ -1,5 +1,5 @@
 {
- "name": "健康源 (28 点播 / 0 直播) · 2026-12-24 06:25",
+ "name": "健康源 (29 点播 / 0 直播) · 2026-12-24 18:57",
  "version": 2,
  "sources": [
   {
@@ -29,6 +29,10 @@
   {
    "name": "爱奇艺资源站",
    "url": "https://iqiyizyapi.com/api.php/provide/vod"
+  },
+  {
+   "name": "小鸡资源站",
+   "url": "https://api.xiaojizy.live/provide/vod"
   },
   {
    "name": "暴风资源站",
